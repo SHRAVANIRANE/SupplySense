@@ -1,0 +1,16 @@
+invoice_id,vendor,item,quantity,unit_price,date
+INV001,Alpha Supplies,Printer Paper,100,5.00,2024-01-10
+INV002,Beta Corp,Toner Cartridge,10,45.00,2024-01-11
+INV003,Alpha Supplies,Printer Paper,100,5.00,2024-01-12
+INV004,Gamma Ltd,USB Cables,500,2.50,2024-01-13
+INV005,Beta Corp,Toner Cartridge,10,95.00,2024-01-14
+INV006,Alpha Supplies,Printer Paper,100,5.00,2024-01-15
+INV007,Delta Inc,Notebooks,50,3.00,2024-01-16
+INV008,Alpha Supplies,Printer Paper,9999,5.00,2024-01-17
+INV009,Gamma Ltd,USB Cables,5,2.50,2024-01-18
+INV010,Beta Corp,Toner Cartridge,10,46.00,2024-01-19
+INV011,Echo Vendors,HDMI Cables,20,8.00,2024-01-20
+INV012,Echo Vendors,HDMI Cables,20,8.00,2024-01-20
+INV013,Delta Inc,Notebooks,50,3.00,2024-01-21
+INV014,Zeta Supplies,Staplers,200,1.50,2024-01-22
+INV015,Beta Corp,Toner Cartridge,10,92.00,2024-01-23
